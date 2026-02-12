@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="prompt">Prompt</string>
+    <string name="save_button">Save</string>
+    <string name="reset_button">Reset</string>
+    <string name="startscreen_error_title">Error:</string>
+    <string name="startscreen_get_image_button_text">Upload Screenshot</string>
+    <string name="nav_back_button_text">back</string>
+    <string name="back_button_subtitle_to_start_screen">to start</string>
+    <string name="button_search_text">Search</string>
+    <string name="button_filter_all">All</string>
+    <string name="button_filter_favorites">Favorites</string>
+    <string name="search_bar_title">Checked texts</string>
+    <string name="start_screen_info_text_first_check">Check your first text.</string>
+    <string name="start_screen_info_text_more_checks">Check other texts.</string>
+    <string name="start_show_more_button_info_text">View all checked texts</string>
+    <string name="start_empty_content_info_title">You have not yet checked any text.</string>
+    <string name="start_empty_content_info_text">Upload your first screenshot and take a look at the results.</string>
+    <string name="start_empty_content_select_image_button_text">Check your first text</string>
+    <string name="pending_check_button_back_subtitle">(check continues)</string>
+    <string name="pending_check_progress_title_part_1">The AI of</string>
+    <string name="pending_check_progress_title_part_2">checks the text for you</string>
+    <string name="pending_check_progress_info_text">%1$d \%% are already checked</string>
+    <string name="pending_check_info_box_title">The check may take a few minutes.</string>
+    <string name="pending_check_info_box_text">You can close the app until then, we will send you a push message when the check is finished.</string>
+    <string name="pending_check_info_box_button_close">Close check</string>
+    <string name="check_details_title_text">The result of your scan:</string>
+    <string name="check_details_progress_info_text">To %1$s \%% this article is true</string>
+    <string name="check_details_content_title">We have noticed the following points:</string>
+    <string name="check_details_learn_more_title">Would you like to better understand how to recognize if a text could be true or not?</string>
+    <string name="check_details_learn_more_description">Just take a look at our collection of texts and sources:</string>
+    <string name="check_details_learn_more_button">Recognize False Information</string>
+    <string name="info_icon_content_description">Info icon</string>
+    <string name="details_info_card_more_details_button_label">View details</string>
+    <string name="settings_demo_mode_switch_label">Demo Mode</string>
+    <string name="language_selection_title_part_1">Welcome to the</string>
+    <string name="language_selection_page_title_2">" App!"</string>
+    <string name="language_selection_page_radio_group_title">Choose your language:</string>
+    <string name="language_selection_page_next_button">Select and continue</string>
+    <string name="check_requests_list_no_favorites_title">No favorites</string>
+    <string name="check_requests_list_no_favorites_text">There are no favorites yet. To add a test procedure to your favorites, use the icon.</string>
+    <string name="reset_onboarding">Reset Onboarding</string>
+    <string name="back_button_subtitle_to_overview">to overview</string>
+    <string name="done_page_title_1">Ahoy,</string>
+    <string name="done_page_title_2">" Fact checker!"</string>
+    <string name="settings_screenshot_tutorial">Screenshot Tutorial</string>
+    <string name="settings_faq">FAQ</string>
+    <string name="settings_terms_of_use">Terms of Use</string>
+    <string name="settings_privacy_policy">Privacy Policy</string>
+    <string name="settings_imprint">Imprint</string>
+    <string name="settings_funded_by">Funded by</string>
+    <string name="settings_funded_by_prefix">BMFTR</string>
+    <string name="back_button_subtitle_to_settings">to settings</string>
+    
+    <!-- Languages with emojis -->
+    <string name="language_english_with_flag">🇬🇧 English</string>
+    <string name="language_spanish_with_flag">🇪🇸 Spanish</string>
+    <string name="language_french_with_flag">🇫🇷 French</string>
+    <string name="language_german_with_flag">🇩🇪 German</string>
+</resources>

@@ -1,0 +1,176 @@
+<resources>
+    <string name="app_name" translatable="false">Nebula</string>
+    <string name="prompt">Prompt</string>
+    <string name="save_button">Save</string>
+    <string name="reset_button">Reset</string>
+    <string name="startscreen_error_title">Error:</string>
+    <string name="startscreen_get_image_button_text">Upload Screenshot</string>
+    <string name="nav_back_button_text">back</string>
+    <string name="back_button_subtitle_to_start_screen">to start</string>
+    <string name="button_search_text">Search</string>
+    <string name="button_filter_all">All</string>
+    <string name="button_filter_favorites">Favorites</string>
+    <string name="search_bar_title">Checked texts</string>
+    <string name="start_screen_info_text_first_check">Check your first text.</string>
+    <string name="start_screen_info_text_more_checks">Check other texts.</string>
+    <string name="start_show_more_button_info_text">View all checked texts</string>
+    <string name="start_empty_content_info_title">You have not yet checked any text.</string>
+    <string name="start_empty_content_info_text">Upload your first screenshot and take a look at the results.</string>
+    <string name="start_empty_content_select_image_button_text">Check your first text</string>
+    <string name="pending_check_button_back_subtitle">(check continues)</string>
+    <string name="pending_check_progress_title_part_1">The AI of</string>
+    <string name="pending_check_progress_title_part_2">checks the text for you</string>
+    <string name="pending_check_progress_info_text">%1$d \%% are already checked</string>
+    <string name="pending_check_info_box_title">The check may take a few minutes.</string>
+    <string name="pending_check_info_box_text">You can close the app until then, we will send you a push message when the check is finished.</string>
+    <string name="pending_check_info_box_button_close">Close check</string>
+    <string name="check_details_title_text">The result of your scan:</string>
+    <string name="check_details_progress_info_text">To %1$s \%% this article is true</string>
+    <string name="check_details_content_title">Folgende kritische Merkmale im Text gefunden worden:</string>
+    <string name="check_details_learn_more_title">Möchtest du besser verstehen, wie man erkennt, ob ein Text wahr sein könnte oder nicht?</string>
+    <string name="check_details_learn_more_description">Schau dir einfach mal unsere Sammlung von Texten und Quellen an:</string>
+    <string name="check_details_learn_more_button">Falschinformationen erkennen</string>
+    
+    <!-- Check Details Description Texts -->
+    <string name="check_details_description_reliable">Insgesamt deutet unsere Bewertung darauf hin, <b>dass der Text vertrauenswürdig ist</b>. Schlüsselaussagen aus dem Text stimmen mit denen aus anderen vertrauenswürdigen Quellen im Internet überein.</string>
+    <string name="check_details_description_uncertain">Insgesamt deutet unsere Bewertung darauf hin, <b>dass der Text nicht eindeutig eingeordnet werden kann</b>. Es gibt sowohl unterstützende als auch widersprüchliche Quellen.</string>
+    <string name="check_details_description_mixed">Insgesamt deutet unsere Bewertung darauf hin, <b>dass der Text potenziell problematisch ist</b>. Schlüsselaussagen aus dem Text stimmen nicht mit denen aus anderen vertrauenswürdigen Quellen im Internet überein.</string>
+    
+    <!-- Check Details AI Assessment -->
+    <string name="check_details_ai_assessment_title">Unsere unverbindliche Einschätzung auf Basis von künstlicher Intelligenz:</string>
+    <string name="info_icon_content_description">Info icon</string>
+    <string name="details_info_card_more_details_button_label">View details</string>
+    <string name="settings_demo_mode_switch_label">Demo Mode</string>
+    <string name="language_selection_title_part_1">Welcome to the</string>
+    <string name="language_selection_page_title_2">" App!"</string>
+    <string name="language_selection_page_radio_group_title">Choose your language:</string>
+    <string name="language_selection_page_next_button">Select and continue</string>
+    <string name="check_requests_list_no_favorites_title">No favorites</string>
+    <string name="check_requests_list_no_favorites_text">There are no favorites yet. To add a test procedure to your favorites, use the icon.</string>
+    <string name="reset_onboarding">Reset Onboarding</string>
+    <string name="back_button_subtitle_to_overview">to overview</string>
+    <string name="done_page_title_1">Ahoy,</string>
+    <string name="done_page_title_2">" Fact checker!"</string>
+    <string name="settings_screenshot_tutorial">Screenshot Tutorial</string>
+    <string name="settings_faq">FAQ</string>
+    <string name="settings_terms_of_use">Terms of Use</string>
+    <string name="settings_privacy_policy">Privacy Policy</string>
+    <string name="settings_imprint">Imprint</string>
+    <string name="settings_funded_by">Funded by</string>
+    <string name="settings_funded_by_prefix">BMFTR</string>
+    <string name="back_button_subtitle_to_settings">to settings</string>
+    
+    <!-- Fake News Intro/Overview Page -->
+    <string name="fake_news_intro_badge">Auffällige Inhalte</string>
+    <string name="fake_news_intro_card_title">Denk daran, deinen Wahlzettel zu unterschreiben ...</string>
+    <string name="fake_news_intro_summary">Insgesamt deutet unsere Bewertung darauf hin, dass der Text potenziell problematisch ist. Schlüsselaussagen aus dem Text stimmen nicht mit denen aus anderen vertrauenswürdigen Quellen im Internet überein.</string>
+    <string name="fake_news_intro_findings_title">Folgende kritische Merkmale im Text gefunden worden:</string>
+    <string name="fake_news_intro_finding_1">Fehlende Quellen:\n\nEs wird eine Behauptung gemacht, aber es gibt keine Beweise oder Quellen dafür.</string>
+    <string name="fake_news_intro_finding_2">Falscher Zusammenhang:\n\nAlte oder falsche Informationen werden benutzt, um etwas zu behaupten, das nicht stimmt.</string>
+    <string name="fake_news_intro_finding_3">Auffällige Darstellung:\n\nEs werden zu viele Farben, Großbuchstaben oder Emojis benutzt, um Aufmerksamkeit zu erregen. Dies wirkt meist nicht vertrauenswürdig.</string>
+    <string name="fake_news_intro_cta_question">Möchtest du besser verstehen, wie man erkennt, ob ein Text wahr sein könnte oder nicht?</string>
+    <string name="fake_news_intro_cta_prompt">Schau dir einfach mal unsere Sammlung von Texten und Quellen an:</string>
+    <string name="fake_news_intro_button">Falschinformationen erkennen</string>
+    <string name="fake_news_intro_notes_title">Persönliche Notizen:</string>
+    <string name="fake_news_intro_notes_placeholder">Was möchtest du dir persönlich zu dem Ergebnis notieren?</string>
+    
+    <!-- Fake News Detection Detail Page -->
+    <string name="fake_news_detection_title">Falschinformationen erkennen</string>
+    <string name="fake_news_detection_intro">In unserer Welt, in der Informationen rund um die Uhr verfügbar sind, fällt es zunehmend schwer, zwischen echten Nachrichten und gezielt verbreiteten Falschmeldungen zu unterscheiden.\n\nAuf dieser Seite zeigen wir dir, worauf du achten solltest, wie du Quellen richtig prüfst und welche typischen Seiten auf Falschinformationen hinweisen.</string>
+    <string name="settings_fake_news_detection">Falschinformationen erkennen</string>
+    
+    <!-- Tips Carousel -->
+    <string name="fake_news_tips_title">Gib Fake News keine Chance!</string>
+    <string name="fake_news_tip_1_title">Hinterfrag die Nachricht!</string>
+    <string name="fake_news_tip_1_description">Von wem kommt die Nachricht?\nWas will der Absender mit der Nachricht erreichen?\nAchtung vor allem bei reißerischen Botschaften.</string>
+    <string name="fake_news_tip_2_title">Check das Bild!</string>
+    <string name="fake_news_tip_2_description">Wo, wann und von wem wurde es aufgenommen?\nWer schickt das Bild rum?\nFindet man es online oder nur in diesem Kontext?</string>
+    <string name="fake_news_tip_3_title">Überprüfe die Quelle!</string>
+    <string name="fake_news_tip_3_description">Steht die Info auch in der Originalquelle?\nGibt es ein Impressum?\nBestätigen andere seriöse Quellen die Fakten?</string>
+    <string name="fake_news_tip_4_title">Leite nicht alles weiter!</string>
+    <string name="fake_news_tip_4_description">Schadet die Nachricht anderen?\nMelde Falschmeldungen bei Faktenchecker-Websites.\nSprich mit Bekannten, wenn sie die News teilen.</string>
+    
+    <!-- Section Headers -->
+    <string name="section_factcheck_networks">Faktencheck-Netzwerke</string>
+    <string name="section_factcheck_tools">Faktencheck-Tools</string>
+    <string name="section_whatsapp_chatbots">Chatbots auf WhatsApp</string>
+    <string name="section_saferinternet">Links aus dem Saferinternet</string>
+    <string name="section_digital_seniors">DigitaleSenior:innen</string>
+    <string name="section_more_links">Weitere interesannte Links</string>
+    
+    <!-- Language badges -->
+    <string name="language_german">Deutsch</string>
+    <string name="language_english">Englisch</string>
+    <string name="language_spanish">Spanisch</string>
+    <string name="language_french">Französisch</string>
+    <string name="language_all">Alle Sprachen</string>
+    
+    <!-- Languages with emojis -->
+    <string name="language_english_with_flag">🇬🇧 Englisch</string>
+    <string name="language_spanish_with_flag">🇪🇸 Spanisch</string>
+    <string name="language_french_with_flag">🇫🇷 Französisch</string>
+    <string name="language_german_with_flag">🇩🇪 Deutsch</string>
+    
+    <!-- FactCheck -->
+    <string name="resource_factcheck_name">FactCheck</string>
+    <string name="resource_factcheck_description">Eine gemeinnützige, unparteiische Organisation, die darauf abzielt, die Verwirrung in der amerikanischen Politik zu verringern.</string>
+    <string name="resource_factcheck_button">Zur FactCheck Website</string>
+    
+    <!-- PolitiFact -->
+    <string name="resource_politifact_name">PolitiFact</string>
+    <string name="resource_politifact_description">Faktencheck-Journalismus für den US-Amerikanischen Raum mit Fokus auf Unabhängigkeit, Transparenz, Fairness und klare Berichterstattung.</string>
+    <string name="resource_politifact_button">Zur PolitiFact Website</string>
+    
+    <!-- Snopes -->
+    <string name="resource_snopes_name">Snopes</string>
+    <string name="resource_snopes_description">Eine unabhängige Faktencheck-Website, die urbane Legenden, Gerüchte und Fehlinformationen aufdeckt.</string>
+    <string name="resource_snopes_button">Zur Snopes Website</string>
+    
+    <!-- Africa Check -->
+    <string name="resource_africa_check_name">Africa Check</string>
+    <string name="resource_africa_check_description">Die erste unabhängige Faktencheck-Organisation Afrikas, die Genauigkeit in der öffentlichen Debatte fördert.</string>
+    <string name="resource_africa_check_button">Zur Africa Check Website</string>
+    
+    <!-- PesaCheck -->
+    <string name="resource_pesa_check_name">PesaCheck</string>
+    <string name="resource_pesa_check_description">Ostafrikas größte Faktencheck-Initiative, die irreführende Behauptungen in 16 afrikanischen Ländern entlarvt.</string>
+    <string name="resource_pesa_check_button">Zur PesaCheck Website</string>
+    
+    <!-- ClaimReviewProject -->
+    <string name="resource_claimreview_name">ClaimReviewProject</string>
+    <string name="resource_claimreview_description">Eine gemeinnützige, unparteiische Organisation, die darauf abzielt, die Verwirrung in der amerikanischen Politik zu verringern.</string>
+    <string name="resource_claimreview_button">Zur ClaimReviewProject Website</string>
+    
+    <!-- PolitiFact Tool -->
+    <string name="resource_politifact_tool_name">PolitiFact</string>
+    <string name="resource_politifact_tool_description">Faktencheck-Journalismus für den US-Amerikanischen Raum mit Fokus auf Unabhängigkeit, Transparenz, Fairness und klare Berichterstattung.</string>
+    
+    <!-- CORRECTIV WhatsApp -->
+    <string name="resource_correctiv_whatsapp_name">CORRECTIV</string>
+    <string name="resource_correctiv_whatsapp_description">Möglichkeit Falschinformationen an CORREKTIV zu melden.</string>
+    <string name="resource_correctiv_whatsapp_button">Whatsapp +49 160 3476409</string>
+    
+    <!-- PolitiFact WhatsApp -->
+    <string name="resource_politifact_whatsapp_name">PolitiFact</string>
+    <string name="resource_politifact_whatsapp_description">Faktencheck-Journalismus für den US-Amerikanischen Raum mit Fokus auf Unabhängigkeit, Transparenz, Fairness und klare Berichterstattung.</string>
+    <string name="resource_politifact_whatsapp_button">Zur FactCheck Website</string>
+    
+    <!-- Saferinternet -->
+    <string name="resource_saferinternet_quiz_name">Quiz zum Thema Fake News</string>
+    <string name="resource_saferinternet_quiz_description">Saferinternet.at hat unterschiedliche Quiz und eine Online-Schnitzeljagd zum Thema Fake News erstellt.</string>
+    <string name="resource_saferinternet_quiz_quellenkritik">Zum Quiz Quellenkritik</string>
+    <string name="resource_saferinternet_quiz_fakenews">Zum Quiz Fake News</string>
+    <string name="resource_saferinternet_schnitzeljagd">Zur Schnitzeljagd Fake News</string>
+    
+    <!-- DigitaleSenior:innen -->
+    <string name="resource_digitalseniors_name">DigitaleSenior:innen</string>
+    <string name="resource_digitalseniors_description">Die unterschiedlichen Materialien der digitalen Senior:innen finden sich auf dieser Seite.</string>
+    <string name="resource_digitalseniors_website">Zur Website DigitaleSenior:innen</string>
+    
+    <!-- Accordion -->
+    <string name="accordion_games_title">Spiele</string>
+    <string name="accordion_games_content">Escape Fake\nFake it to Make it\nBad News\nReal or AI? The Game</string>
+    <string name="accordion_videos_title">Videos</string>
+    <string name="source_tagesschau_card2_title">Why Trust Tagesschau?</string>
+    <string name="source_tagesschau_card2_text">As a public broadcaster, Tagesschau adheres to strict journalistic standards and is independent from political and economic interests. All information is carefully fact-checked before publication.</string>
+</resources>
